@@ -2,6 +2,8 @@
 
 Measure how far away the Moon is with two phone photos, taken at the same moment in two far-apart places.
 
+![The start of the page: a half Moon beside the words Two friends, one Moon](screenshot.jpg)
+
 You and a friend each see the Moon's face turned a tiny bit differently. For Dallas and London it's about one degree. This page measures that turn and works out the distance. The usual way to do this needs stars in the photo to line things up, and phone photos of the Moon almost never show stars.
 
 Open `docs/index.html` through any web server, such as `python -m http.server`. It also tells you when both of you can see the Moon. Your photos stay on your device.
